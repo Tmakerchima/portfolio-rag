@@ -1,7 +1,7 @@
 ---
 document_type: github_trend
-snapshot_date: 2026-08-25
-expires_at: 2026-09-08
+snapshot_date: 2026-12-07
+expires_at: 2026-12-21
 analysis_date: 2026-08-25
 analysis_expires_at: 2026-09-08
 source_url: https://github.com/trending
@@ -9,7 +9,7 @@ time_window: weekly+monthly
 ---
 # GitHub Trend 追踪 — AI Agent、RAG 与开发者工具
 
-> 快照日期：2026-08-25
+> 快照日期：2026-12-07
 > 数据窗口：GitHub Trending · This week + This month
 > 官方来源：https://github.com/trending?since=weekly 与 https://github.com/trending?since=monthly
 > 入选规则：满足以下任一条件即可进入候选：最近一周 Trending、最近一月 Trending，或与 Agent 相关且累计 Star ≥ 50,000。累计 Star 取自 Trending 页面或 GitHub Repository Search API，并在 Repository API 可用时复核。
@@ -20,14 +20,14 @@ time_window: weekly+monthly
 <!-- TREND_SNAPSHOT_START -->
 | 仓库 | 入选信号 | 累计 Stars | 周/月新增 | 简介 |
 |---|---|---:|---:|---|
-| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 近一周 / 高 Star | 116,193 | 周 +10,647 | 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. |
-| [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | 近一月 | 24,359 | 月 +15,093 | TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks. |
-| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | 近一月 | 24,039 | 月 +14,346 | A skill to stop your coding agent from burying the answer. ADHD-friendly output. |
-| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 近一周 / 近一月 | 33,129 | 周 +4,048 / 月 +5,784 | Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills. |
-| [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 近一月 | 28,975 | 月 +19,889 | Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 \| 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端 |
-| [anthropics/claude-plugins-community](https://github.com/anthropics/claude-plugins-community) | 近一周 | 1,505 | 周 +877 | Community plugin marketplace for Claude Cowork and Claude Code. Read-only mirror — submit plugins at clau.de/plugin-directory-submission. |
-| [microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners) | 近一月 / 高 Star | 66,862 | 月 +14,152 | 12 Weeks, 24 Lessons, AI for All! |
-| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 近一月 | 25,371 | 月 +15,714 | Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work. |
+| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 近一周 / 近一月 | 36,089 | 周 +7,983 / 月 +30,664 | A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 近一周 / 高 Star | 136,288 | 周 +5,939 | A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. |
+| [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | 近一月 | 16,781 | 月 +6,904 | The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.  |
+| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 近一周 / 近一月 | 17,075 | 周 +2,853 / 月 +8,309 | A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 近一周 / 近一月 / 高 Star | 81,652 | 周 +4,233 / 月 +14,858 | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. |
+| [anthropics/skills](https://github.com/anthropics/skills) | 近一月 / 高 Star | 205,317 | 月 +17,647 | Public repository for Agent Skills |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 高 Star | 341,589 | — | Skills for Real Engineers. Straight from my .agents directory. |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 高 Star | 317,912 | — | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. |
 <!-- TREND_SNAPSHOT_END -->
 
 本表由定时任务合并 GitHub Trending weekly 与 monthly 页面，并用 Repository API 补充累计 Star；下方深度观察由人工维护，并保留独立的分析日期和有效期。
