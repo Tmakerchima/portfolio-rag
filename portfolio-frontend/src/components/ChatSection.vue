@@ -141,12 +141,9 @@ async function ask(q?: string) {
 </script>
 
 <template>
-  <section id="chat" class="content-section chat-section" aria-labelledby="chat-title">
-    <div class="section-header chat-heading">
-      <p class="eyebrow">Portfolio AI</p>
-      <h2 id="chat-title">Ask me anything.</h2>
-      <p>想快速了解我的经历或项目？直接问就好。回答基于个人知识库，并会按需查询 GitHub 与博客。</p>
-    </div>
+  <section id="chat" class="section chat-section" aria-labelledby="chat-title">
+    <h2 id="chat-title" class="section-label">Ask <span lang="zh-CN">问问我的 AI</span></h2>
+    <p class="chat-intro">想了解我的经历或项目？直接问。回答基于个人知识库，按需查询 GitHub 与博客。</p>
 
     <div class="chat-workspace" :aria-busy="loading">
       <div class="prompt-list" aria-label="推荐问题">
