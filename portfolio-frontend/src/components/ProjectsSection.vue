@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { links } from '../links'
+import { links, trackForkDescription } from '../links'
 
 interface ProjectLink {
   label: string
@@ -24,14 +24,17 @@ const projects: Project[] = [
       { label: 'GitHub', href: links.enterpriseRagRepo },
     ],
   },
-  {
+]
+
+// TrackFork is listed only once its URL is configured (VITE_TRACKFORK_URL or TRACKFORK_FALLBACK_URL in links.ts).
+if (links.trackFork) {
+  projects.push({
     name: 'TrackFork',
-    // TODO: replace with the real one-line TrackFork description.
-    description: 'TrackFork',
+    description: trackForkDescription,
     stack: [],
     links: [{ label: 'Visit', href: links.trackFork }],
-  },
-]
+  })
+}
 </script>
 
 <template>
