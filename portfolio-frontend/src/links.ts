@@ -1,10 +1,10 @@
 // All outbound links of the homepage live here, so URLs can be changed in one place.
 
 /**
- * TrackFork URL fallback — used only when `VITE_TRACKFORK_URL` is not set at build time.
- * Paste the real TrackFork URL here (or set VITE_TRACKFORK_URL). While empty, the TrackFork card is hidden.
+ * TraceFork URL fallback — used only when `VITE_TRACEFORK_URL` is not set at build time.
+ * Paste the real TraceFork URL here (or set VITE_TRACEFORK_URL). While empty, the TraceFork card is hidden.
  */
-export const TRACKFORK_FALLBACK_URL = ''
+export const TRACEFORK_FALLBACK_URL = ''
 
 const env = import.meta.env
 
@@ -15,8 +15,12 @@ export const links = {
   enterpriseRagLive:
     env.VITE_ENTERPRISE_RAG_LIVE_URL?.trim() || 'https://enterprise-rag-frontend-seven.vercel.app',
   enterpriseRagRepo: 'https://github.com/Tmakerchima/EnterpriseRAG',
-  trackFork: env.VITE_TRACKFORK_URL?.trim() || TRACKFORK_FALLBACK_URL,
+  traceFork: env.VITE_TRACEFORK_URL?.trim() || TRACEFORK_FALLBACK_URL,
+  /** Optional TraceFork repository; adds a "GitHub" link to the card when set. */
+  traceForkRepo: env.VITE_TRACEFORK_REPO?.trim() || '',
 } as const
 
-/** One-line TrackFork description (`VITE_TRACKFORK_DESC`), with a placeholder fallback. */
-export const trackForkDescription = env.VITE_TRACKFORK_DESC?.trim() || 'TrackFork'
+/** One-line TraceFork description (`VITE_TRACEFORK_DESC` overrides the default copy). */
+export const traceForkDescription =
+  env.VITE_TRACEFORK_DESC?.trim() ||
+  'Git 式时间旅行调试器：分叉重跑多 Agent 工作流任意步骤，上游复用缓存 0\u00a0Token；纯 PostgreSQL 持久化执行引擎。'
