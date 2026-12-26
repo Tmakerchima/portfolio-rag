@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { links, knowledgeAgentDescription } from '../links'
+import { links, workflowAgentDescription, knowledgeAgentDescription } from '../links'
 
 interface ProjectLink {
   label: string
@@ -16,12 +16,12 @@ interface Project {
 // Edit project copy here. The first link of each project is also used for its title.
 const projects: Project[] = [
   {
-    name: 'EnterpriseRAG',
-    description: '带权限控制、混合检索与可插拔重排的企业知识库助手，回答可验证、可追溯。',
-    stack: ['Java 21', 'Spring AI', 'PGVector', 'BM25', 'Vue 3'],
+    name: 'Enterprise Workflow Agent',
+    description: workflowAgentDescription,
+    stack: ['Java 21', 'Spring Boot 3', 'Spring AI', 'PostgreSQL', 'Vue 3'],
     links: [
-      { label: 'Live', href: links.enterpriseRagLive },
-      { label: 'GitHub', href: links.enterpriseRagRepo },
+      { label: 'Live', href: links.workflowAgentLive },
+      { label: 'GitHub', href: links.workflowAgentRepo },
     ],
   },
   {

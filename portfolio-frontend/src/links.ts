@@ -1,5 +1,9 @@
 // All outbound links of the homepage live here, so URLs can be changed in one place.
 
+export const WORKFLOW_AGENT_DEFAULT_URL = 'https://enterprise-workflow-agent.vercel.app'
+export const WORKFLOW_AGENT_DEFAULT_REPO =
+  'https://github.com/Tmakerchima/enterprise-workflow-agent'
+
 export const KNOWLEDGE_AGENT_DEFAULT_URL = 'https://knowledge.tmakerchima.cn'
 export const KNOWLEDGE_AGENT_DEFAULT_REPO =
   'https://github.com/Tmakerchima/enterprise-knowledge-agent'
@@ -15,14 +19,16 @@ export const links = {
   github: 'https://github.com/Tmakerchima',
   email: 'mailto:709851837@qq.com',
   blog: 'https://tmakerchima.github.io',
-  enterpriseRagLive: normalizeUrl(
-    env.VITE_ENTERPRISE_RAG_LIVE_URL,
-    'https://enterprise-rag-frontend-seven.vercel.app',
-  ),
-  enterpriseRagRepo: 'https://github.com/Tmakerchima/EnterpriseRAG',
+  workflowAgentLive: normalizeUrl(env.VITE_WORKFLOW_AGENT_URL, WORKFLOW_AGENT_DEFAULT_URL),
+  workflowAgentRepo: normalizeUrl(env.VITE_WORKFLOW_AGENT_REPO, WORKFLOW_AGENT_DEFAULT_REPO),
   knowledgeAgent: normalizeUrl(env.VITE_KNOWLEDGE_URL, KNOWLEDGE_AGENT_DEFAULT_URL),
   knowledgeAgentRepo: normalizeUrl(env.VITE_KNOWLEDGE_REPO, KNOWLEDGE_AGENT_DEFAULT_REPO),
 } as const
+
+/** One-line Enterprise Workflow Agent description (`VITE_WORKFLOW_AGENT_DESC` overrides the default copy). */
+export const workflowAgentDescription =
+  env.VITE_WORKFLOW_AGENT_DESC?.replace(/^\uFEFF/, '').trim() ||
+  '面向财税等企业流程的多步骤 AI Agent 平台：17 状态显式工作流引擎、10 类业务工具与文件解析校验，内置 4 类不可绕过人工审批门控、幂等与崩溃恢复，8/8 评测通过，提供在线演示。'
 
 /** One-line Enterprise Knowledge Agent description (`VITE_KNOWLEDGE_DESC` overrides the default copy). */
 export const knowledgeAgentDescription =
