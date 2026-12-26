@@ -1,6 +1,6 @@
 // All outbound links of the homepage live here, so URLs can be changed in one place.
 
-export const WORKFLOW_AGENT_DEFAULT_URL = 'https://enterprise-workflow-agent.vercel.app'
+export const WORKFLOW_AGENT_DEFAULT_URL = 'https://workflow.tmakerchima.cn'
 export const WORKFLOW_AGENT_DEFAULT_REPO =
   'https://github.com/Tmakerchima/enterprise-workflow-agent'
 
