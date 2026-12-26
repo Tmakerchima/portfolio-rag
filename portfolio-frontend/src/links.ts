@@ -1,10 +1,13 @@
 // All outbound links of the homepage live here, so URLs can be changed in one place.
 
-/**
- * TraceFork URL fallback — used only when `VITE_TRACEFORK_URL` is not set at build time.
- * Paste the real TraceFork URL here (or set VITE_TRACEFORK_URL). While empty, the TraceFork card is hidden.
- */
-export const TRACEFORK_FALLBACK_URL = ''
+export const KNOWLEDGE_AGENT_DEFAULT_URL = 'https://knowledge.tmakerchima.cn'
+export const KNOWLEDGE_AGENT_DEFAULT_REPO =
+  'https://github.com/Tmakerchima/enterprise-knowledge-agent'
+
+function normalizeUrl(raw: string | undefined, fallback: string): string {
+  const cleaned = raw?.replace(/^\uFEFF/, '').trim().replace(/\/+$/, '')
+  return cleaned || fallback
+}
 
 const env = import.meta.env
 
@@ -12,15 +15,16 @@ export const links = {
   github: 'https://github.com/Tmakerchima',
   email: 'mailto:709851837@qq.com',
   blog: 'https://tmakerchima.github.io',
-  enterpriseRagLive:
-    env.VITE_ENTERPRISE_RAG_LIVE_URL?.trim() || 'https://enterprise-rag-frontend-seven.vercel.app',
+  enterpriseRagLive: normalizeUrl(
+    env.VITE_ENTERPRISE_RAG_LIVE_URL,
+    'https://enterprise-rag-frontend-seven.vercel.app',
+  ),
   enterpriseRagRepo: 'https://github.com/Tmakerchima/EnterpriseRAG',
-  traceFork: env.VITE_TRACEFORK_URL?.trim() || TRACEFORK_FALLBACK_URL,
-  /** Optional TraceFork repository; adds a "GitHub" link to the card when set. */
-  traceForkRepo: env.VITE_TRACEFORK_REPO?.trim() || '',
+  knowledgeAgent: normalizeUrl(env.VITE_KNOWLEDGE_URL, KNOWLEDGE_AGENT_DEFAULT_URL),
+  knowledgeAgentRepo: normalizeUrl(env.VITE_KNOWLEDGE_REPO, KNOWLEDGE_AGENT_DEFAULT_REPO),
 } as const
 
-/** One-line TraceFork description (`VITE_TRACEFORK_DESC` overrides the default copy). */
-export const traceForkDescription =
-  env.VITE_TRACEFORK_DESC?.trim() ||
-  'Git 式时间旅行调试器：分叉重跑多 Agent 工作流任意步骤，上游复用缓存 0\u00a0Token；纯 PostgreSQL 持久化执行引擎。'
+/** One-line Enterprise Knowledge Agent description (`VITE_KNOWLEDGE_DESC` overrides the default copy). */
+export const knowledgeAgentDescription =
+  env.VITE_KNOWLEDGE_DESC?.replace(/^\uFEFF/, '').trim() ||
+  '多租户企业知识库 AI Agent：RBAC 密级隔离、PDF/DOCX/MD 异步分块与 pgvector Hybrid RAG（RRF 融合）；内置 10 状态显式状态机与人工审批门控，18/18 评估零幻觉、零越权泄漏，提供在线演示。'

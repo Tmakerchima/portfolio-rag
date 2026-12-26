@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { links, traceForkDescription } from '../links'
+import { links, knowledgeAgentDescription } from '../links'
 
 interface ProjectLink {
   label: string
@@ -24,20 +24,16 @@ const projects: Project[] = [
       { label: 'GitHub', href: links.enterpriseRagRepo },
     ],
   },
-]
-
-// TraceFork is listed only once its URL is configured (VITE_TRACEFORK_URL or TRACEFORK_FALLBACK_URL in links.ts).
-if (links.traceFork) {
-  projects.push({
-    name: 'TraceFork',
-    description: traceForkDescription,
-    stack: ['Java 21', 'Spring Boot', 'PostgreSQL', 'Vue 3', 'MCP'],
+  {
+    name: 'Enterprise Knowledge Agent',
+    description: knowledgeAgentDescription,
+    stack: ['Java 21', 'Spring Boot 3', 'PostgreSQL pgvector', 'Hybrid RAG', 'Vue 3'],
     links: [
-      { label: 'Live', href: links.traceFork },
-      ...(links.traceForkRepo ? [{ label: 'GitHub', href: links.traceForkRepo }] : []),
+      { label: 'Live', href: links.knowledgeAgent },
+      ...(links.knowledgeAgentRepo ? [{ label: 'GitHub', href: links.knowledgeAgentRepo }] : []),
     ],
-  })
-}
+  },
+]
 </script>
 
 <template>
