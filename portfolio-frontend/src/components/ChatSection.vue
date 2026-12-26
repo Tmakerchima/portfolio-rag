@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { onMounted, ref } from 'vue'
 
-const API_BASE = (import.meta.env.VITE_API_BASE || 'http://localhost:8080').replace(/\/+$/, '')
+const API_BASE = (import.meta.env.VITE_API_BASE?.trim() || (import.meta.env.DEV ? 'http://localhost:8080' : '')).replace(/\/+$/, '')
 
 interface ToolUsage {
   origin: string
