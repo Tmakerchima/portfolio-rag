@@ -7,7 +7,7 @@ export const ABOUT_MAC_MD = `# 马驰 — 个人与工程档案
 - 姓名：马驰（英文名 Mac Ma，网络 ID：machi / tmakerchima）
 - 生日：12 月 23 日
 - 意向城市：宁波、杭州、上海
-- 邮箱：709851837@qq.com
+- 邮箱：tamkerchima@gmail.com
 - 个人博客：https://tmakerchima.github.io
 - GitHub：https://github.com/Tmakerchima
 - 个人主页：https://tmakerchima.cn

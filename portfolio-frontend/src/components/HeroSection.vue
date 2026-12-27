@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import EmailLink from './EmailLink.vue'
 import { links } from '../links'
 </script>
 
@@ -22,7 +23,7 @@ import { links } from '../links'
             GitHub<span class="sr-only">（新窗口打开）</span>
           </a>
         </li>
-        <li><a :href="links.email">Email</a></li>
+        <li><EmailLink /></li>
         <li>
           <a :href="links.blog" target="_blank" rel="noopener noreferrer">
             Blog<span class="sr-only">（新窗口打开）</span>

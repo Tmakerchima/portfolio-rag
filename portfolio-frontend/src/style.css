@@ -174,7 +174,8 @@ ul {
 .site-nav a:hover,
 .inline-links a:hover,
 .project-links a:hover,
-.more-link:hover {
+.more-link:hover,
+.email-link.copied {
   color: var(--accent);
 }
 

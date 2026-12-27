@@ -1,5 +1,7 @@
 // All outbound links of the homepage live here, so URLs can be changed in one place.
 
+export const CONTACT_EMAIL = 'tamkerchima@gmail.com'
+
 export const WORKFLOW_AGENT_DEFAULT_URL = 'https://workflow.tmakerchima.cn'
 export const WORKFLOW_AGENT_DEFAULT_REPO =
   'https://github.com/Tmakerchima/enterprise-workflow-agent'
@@ -17,7 +19,7 @@ const env = import.meta.env
 
 export const links = {
   github: 'https://github.com/Tmakerchima',
-  email: 'mailto:709851837@qq.com',
+  email: `mailto:${CONTACT_EMAIL}`,
   blog: 'https://tmakerchima.github.io',
   workflowAgentLive: normalizeUrl(env.VITE_WORKFLOW_AGENT_URL, WORKFLOW_AGENT_DEFAULT_URL),
   workflowAgentRepo: normalizeUrl(env.VITE_WORKFLOW_AGENT_REPO, WORKFLOW_AGENT_DEFAULT_REPO),
